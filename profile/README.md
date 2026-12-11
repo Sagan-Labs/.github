@@ -1,4 +1,4 @@
-# This is future. This is Sagan Inc.
+# This is future. This is Sagan Labs.
 
 ## :dart: Intro
 
