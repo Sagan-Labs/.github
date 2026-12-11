@@ -9,16 +9,3 @@ At Sagan Inc, we believe that technology should be intuitive, efficient, and acc
 We understand that every business is unique, which is why we take the time to understand your goals and requirements before tailoring a solution that fits your specific needs. Our agile approach to project management ensures that we deliver high-quality results within budget and on time, every time.
 
 With a focus on innovation and customer satisfaction, Sagan Inc is poised to become a leading player in the technology industry. Contact us today to learn more about our services and how we can help take your business to the next level.
-
-## :hammer_and_wrench: Main technologies
-
-- [React](https://react.dev/)
-- [React Native](https://reactnative.dev/)
-- [Node](https://nodejs.org/en)
-- [Nest](https://nestjs.com/)
-- [Next](https://nextjs.org/)
-- [Graphql](https://graphql.org/)
-
-## :email: Contact
-
-- [Marcos](mailto:andremarcos967@gmail.com)
